@@ -11,6 +11,6 @@ Autocompletion `pm2 completion install`
 [auto](https://pm2.io/doc/en/runtime/guide/installation/#cli-autocompletion)
 
 
-Mantener PM2 updated:
+Mantener PM2 updated: `npm install pm2 -g && pm2 update`
 
-`npm install pm2 -g && pm2 update`
+Generar `ecosystem.config.js` template: `pm2 init`
