@@ -9,6 +9,7 @@ Npm Packages:
 * [PM2](https://pm2.io/) `sudo npm install pm2 -g` 
 Autocompletion `pm2 completion install` 
 [auto](https://pm2.io/doc/en/runtime/guide/installation/#cli-autocompletion)
+* Manejo de Sessiones: [Express-Session](https://www.npmjs.com/package/express-session)
 
 
 Mantener PM2 updated: `npm install pm2 -g && pm2 update`
